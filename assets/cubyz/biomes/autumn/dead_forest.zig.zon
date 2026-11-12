@@ -25,7 +25,7 @@
 	.structures = .{
 		.{
 			.id = "cubyz:ground_patch",
-			.block = "cubyz:soil",
+			.block = "cubyz:sediment:cubyz:soil",
 			.chance = 0.5,
 			.width = 5,
 			.variation = 4,

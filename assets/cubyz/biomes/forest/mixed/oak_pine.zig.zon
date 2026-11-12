@@ -13,6 +13,7 @@
 	.maxRadius = 320,
 	.roughness = 10,
 	.hills = 12,
+	.chance = 100,
 	.music = "cubyz:totaldemented/leaves",
 	.validPlayerSpawn = true,
 	.ground_structure = .{
@@ -88,7 +89,7 @@
 		},
 		.{
 			.id = "cubyz:ground_patch",
-			.block = "cubyz:soil",
+			.block = "cubyz:sediment:cubyz:soil",
 			.chance = 0.1,
 			.width = 5,
 			.variation = 4,

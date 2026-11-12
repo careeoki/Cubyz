@@ -1,0 +1,13 @@
+.{
+	.tags = .{.diggable},
+	.blockHealth = 0.1,
+	.drops = .{
+		.{.items = .{.none}},
+	},
+	.rotation = "cubyz:ore",
+	.model = "cubyz:cube",
+	.texture = "cubyz:sediment",
+	.item = .{
+		.texture = "pebbles.png",
+	},
+}

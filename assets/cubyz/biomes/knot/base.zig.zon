@@ -1,0 +1,29 @@
+.{
+	.chance = 0.2,
+	.climate = .{.barren,},
+	.minHeightLimit = 7,
+	.minHeight = 30,
+	.maxHeight = 40,
+	.maxHeightLimit = 50,
+	.smoothBeaches = true,
+	.minRadius = 64,
+	.maxRadius = 200,
+	.roughness = 2,
+	.hills = 8,
+	.music = "cubyz:totaldemented/leaves",
+	.validPlayerSpawn = true,
+	.ground_structure = .{
+		"2 to 5 cubyz:knot",
+		"1 to 3 cubyz:creeping_knot:cubyz:slate/smooth",
+	},
+	.structures = .{
+	},
+	.transitionBiomes = .{
+		.{
+			.id = "cubyz:knot/edge",
+			.chance = 1,
+			.width = 1,
+			.climate = .{.balanced},
+		},
+	},
+}

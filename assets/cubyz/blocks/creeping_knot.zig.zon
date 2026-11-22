@@ -1,0 +1,13 @@
+.{
+	.tags = .{.stone, .mineable},
+	.blockHealth = 2,
+	.drops = .{
+		.{.items = .{.auto}},
+	},
+	.rotation = "cubyz:ore",
+	.model = "cubyz:cube",
+	.texture = "cubyz:creeping_knot",
+	.item = .{
+		.texture = "pebbles.png",
+	},
+}

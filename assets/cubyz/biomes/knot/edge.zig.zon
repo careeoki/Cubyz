@@ -1,0 +1,29 @@
+.{
+	.chance = 0,
+	.climate = .{.barren,},
+	.minHeightLimit = 7,
+	.minHeight = 22,
+	.maxHeight = 40,
+	.maxHeightLimit = 50,
+	.smoothBeaches = true,
+	.minRadius = 64,
+	.maxRadius = 200,
+	.roughness = 10,
+	.hills = 10,
+	.music = "cubyz:totaldemented/leaves",
+	.validPlayerSpawn = true,
+	.ground_structure = .{
+		"cubyz:creeping_knot:cubyz:silt",
+	},
+	.structures = .{
+		.{
+			.id = "cubyz:ground_patch",
+			.block = "cubyz:silt",
+			.chance = 0.1,
+			.width = 7,
+			.variation = 3,
+			.depth = 1,
+			.smoothness = 0.9,
+		},
+	},
+}

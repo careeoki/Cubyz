@@ -78,7 +78,7 @@
 			.id = "cubyz:sbb",
 			.structure = "cubyz:tree/willow/swamp",
 			.placeMode = .degradable,
-			.chance = 0.4,
+			.chance = 0.2,
 		},
 	},
 }

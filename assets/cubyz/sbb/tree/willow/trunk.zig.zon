@@ -4,6 +4,7 @@
 		.{.id = "cubyz:tree/willow/trunk/1"},
 		.{.id = "cubyz:tree/willow/trunk/2"},
 		.{.id = "cubyz:tree/willow/trunk/3"},
+		.{.id = "cubyz:tree/willow/trunk/4"},
 	},
 	.children = .{
 		.brown = "cubyz:tree/willow/branch",

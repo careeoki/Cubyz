@@ -10,5 +10,6 @@
 		.brown = "cubyz:tree/willow/branch",
 		.green = "cubyz:tree/willow/crown",
 		.blue = "cubyz:tree/willow/small_branch",
+		.red = "cubyz:tree/willow/deco",
 	},
 }

@@ -7,5 +7,6 @@
 	.children = .{
 		.brown = "cubyz:tree/willow/trunk",
 		.white = "cubyz:tree/willow/roots",
+		.red = "cubyz:tree/willow/deco",
 	},
 }

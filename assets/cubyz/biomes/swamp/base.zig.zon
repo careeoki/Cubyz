@@ -76,7 +76,7 @@
 		},
 		.{
 			.id = "cubyz:sbb",
-			.structure = "cubyz:tree/willow/young",
+			.structure = "cubyz:tree/willow/base",
 			.placeMode = .degradable,
 			.chance = 0.2,
 		},

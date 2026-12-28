@@ -11,19 +11,13 @@ So, before making a suggestion here on github (you can of course freely discuss 
 ## Requirements
 
 ### Textures
-If you want to add new textures, make sure they fit the style of the game. It's recommended that you have baseline skills in pixel art before attempting to make textures. A great collection of tutorials can be found [here](https://lospec.com/pixel-art-tutorials)
 
-If any of the following points are ignored, your texture will be rejected:
-1. Resolution is 16 x 16
-2. Lighting direction is top-left for items and blocks.
-3. Keep colour palettes small. Do not use near-duplicate colours, do not use noise, filters, or brushes that create unnecessary amounts of colours. Most blocks can be textured with ~4-6 colours.
-4. Reference other block textures to see how colours & contrast is used. Test your textures ingame alongside other blocks.
-5. Blocks should tile smoothly. Avoid creating seams or repetitive patterns.
-6. Use hue shifting conservatively. Take the material into account when choosing colours.
-7. Items have full, coloured, 1-pixel outlines. It should be shaded so that the side in light (top left) is brighter, while the side in shadow (bottom right) is darker.
-8. Items should have higher contrast than their block counterparts.
+[Blockbench's Minecraft Style Guide](https://blockbench.net/wiki/guides/minecraft-style-guide/) is a very good overview of texturing and modelling for any block game. There are some additional things to note, and some ways in which Cubyz differs.
 
-Your texture may be edited or replaced to ensure a consistent art style throughout the game.
+
+Models
+
+Models in Cubyz can be a bit more detailed. For example, additional planes can be used to 
 
 For further information, ask <img src="https://avatars.githubusercontent.com/u/122191047" width="20" height="20">[careeoki](https://github.com/careeoki) on [Discord](https://discord.gg/XtqCRRG). She has made a majority of the art for Cubyz.
 

@@ -1,0 +1,7 @@
+.{
+	.model = "cubyz:sapling/oak",
+	.texture = "cubyz:sapling/seed/oak",
+	.item = .{
+		.texture = "sapling/oak.png",
+	},
+}
